@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style>
+	body {background-color: }
+	h1 {font-weight:bold; text-align: center;}
+	h2 {color: }
+	table, th, td {border: 2px solid black; border-collapse: collapse; padding: 5px}
+	</style>
+</head>
+<body>
+
+
+</body>
+</html>
