@@ -2,14 +2,44 @@
 <html>
 <head>
 	<style>
-	body {background-color: }
+	body {background-color: snow; font-family: Garamond, serif;}
 	h1 {font-weight:bold; text-align: center;}
-	h2 {color: }
+	h2 {text-decoration: underline; text-decoration-color:royalblue;}
 	table, th, td {border: 2px solid black; border-collapse: collapse; padding: 5px}
 	</style>
 </head>
 <body>
-
-
+	<h1><span style="font-weight:900">National Gallery of Art</span>: A Heuristic Analysis</h1>
+		<p>Donald Gallagher, </p> #Add your name here!
+<br>
+	<h2>Information System Description</h2>
+		<p style="color:blue">Replace this text with Alyssah's introduction.</p>
+	<h2>Heuristic Analysis</h2>
+		<p style="color:blue">Replace this text with the synthesized heuristic analysis.</p>
+		<table>
+			<tr>
+				<th>Heading 1</th>
+				<th>Heading 2</th>
+				<th>Heading 3</th>
+			</tr>
+			<tr>
+				<td>Content 1</td>
+				<td>Content 2</td>
+				<td>Content 3</td>
+			</tr>
+		</table>
+	<h2>Client Recommendations</h2>
+		<p style="color:blue">Replace this text with recommendations.</p>
+		<ul>
+			<li>Bullet 1</li>
+			<li>Bullet 2</li>
+		</ul>
+		<p style="color:blue">Replace this text with more recommendations.</p>
+		<ol>
+			<li>Number 1</li>
+			<li>Number 2</li>
+		</ol>
+<hr>
+<p>© Donald Gallagher,  2026. All Rights Reserved. No generative artificial intelligence (AI) was used in the creation, writing, or editing of this work. Without limiting the author's exclusive rights under copyright, any use of this publication to train generative AI technologies is expressly prohibited.</p>
 </body>
 </html>
