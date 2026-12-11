@@ -2,12 +2,15 @@
 <html>
 <head>
 	<style>
-	body {background-color: snow; font-family: Garamond, serif;}
-	h1 {font-weight:bold; text-align:center;}
-	h2 {text-decoration: underline; text-decoration-color:royalblue;margin-left:25px}
-	h3 {margin-left:25px}
-	p {margin-left:25px;margin-right:25px}
-	table, th, td {border: 2px solid black; border-collapse: collapse; padding: 5px;margin-left:25px;margin-right:25px}
+		body {background-color: snow; font-family: Garamond, serif;}
+		h1 {font-weight:bold; text-align:center;}
+		h2 {text-decoration: underline; text-decoration-color:royalblue;margin-left:25px}
+		h3 {margin-left:25px}
+		p {margin-left:25px;margin-right:25px}
+		table, th, td {border: 2px solid black; border-collapse: collapse; padding: 5px;margin-left:25px;margin-right:25px}
+		#pros-table-and-visuals {display:inline-block}
+		#pros-table {float:right}
+		#pros-visuals {float:left; padding:0px 20px 0px 0px}
 	</style>
 </head>
 <body>
@@ -20,6 +23,11 @@
 
 	<h2 style="text-decoration-color:orchid">Heuristic Analysis</h2>
 	<h3>Pros</h3>
+	<div id="pros-table-and-visuals">
+		<div id="pros-visuals">
+			<img src="Match_facet_search.png" alt="WIP" width="100" height="80">
+		</div>
+		<div id="pros-table">
 		<table>
 			<tr>
 				<th>Heuristic</th>
@@ -42,6 +50,8 @@
 				<td>The faceted filter options (artists, subject, artwork type, art movement, date, etc.) are appropriate for filtering art pieces and are useful for further honing a keyword search. The facet terms used are not art history jargon and can be understood by the majority of high school and undergraduate students, and possibly younger users.</td>
 			</tr>
 		</table>
+		</div>
+	</div>
 	<h3>Cons</h3>
 		<table>
 			<tr>
@@ -76,8 +86,6 @@
 		</table>
 
 	<div class="row">
-		<div class="column">
-			<img src="Match_facet_search.png" alt="WIP" width="25" height="20" style="float:right">
 		</div>
 		<div class="column">
 			<img src="Recognition_search.png" alt="WIP" style="width:100%">
