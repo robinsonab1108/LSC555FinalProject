@@ -8,9 +8,8 @@
 		h3 {margin-left:25px}
 		p {margin-left:25px;margin-right:25px}
 		table, th, td {border: 2px solid black; border-collapse: collapse; padding: 5px;margin-left:25px;margin-right:25px}
-		#pros-table-and-visuals {display:inline-block}
-		#pros-table {float:left}
-		#pros-visuals {float:right; padding:0px 20px 0px 0px}
+		.column {float:left; width: 33.33%; padding: 5px}
+		.row::after {content:""; clear:both; display:table}
 	</style>
 </head>
 <body>
@@ -23,10 +22,7 @@
 
 	<h2 style="text-decoration-color:orchid">Heuristic Analysis</h2>
 	<h3>Pros</h3>
-	<div id="pros-table-and-visuals">
-		<div id="pros-visuals" class="column">
-			<img src="Match_facet_search.png" alt="WIP" width="300" height="200">
-		</div>
+	<div id="pros-table-and-visuals" class="row">
 		<div id="pros-table" class="column">
 		<table>
 			<tr>
@@ -50,6 +46,9 @@
 				<td>The faceted filter options (artists, subject, artwork type, art movement, date, etc.) are appropriate for filtering art pieces and are useful for further honing a keyword search. The facet terms used are not art history jargon and can be understood by the majority of high school and undergraduate students, and possibly younger users.</td>
 			</tr>
 		</table>
+		</div>
+		<div id="pros-visuals" class="column">
+			<img src="Match_facet_search.png" alt="WIP" width="300" height="200">
 		</div>
 	</div>
 	<h3>Cons</h3>
