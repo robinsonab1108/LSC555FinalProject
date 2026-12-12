@@ -9,7 +9,7 @@
 		p {margin-left:25px;margin-right:25px}
 		table, th, td {border: 2px solid black; border-collapse: collapse; padding: 5px;margin-left:25px;}
 		* {box-sizing:border-box;}
-		.column {float:left; width: 45%; margin-left:25px}
+		.column {float:left; width: 40%; margin-left:25px}
 		.row::after {content:""; clear:both; display:table}
 	</style>
 </head>
@@ -48,9 +48,9 @@
 			</tr>
 		</table>
 		</div>
-		<div id="pros-visuals" class="column">
+		<div id="pros-visuals1" class="column">
 			<figure>
-				<img src="Recognition_search_instructions.png" alt="Recognition_search_instructions.png" style="width:50%">
+				<img src="Recognition_search_instructions.png" alt="Recognition_search_instructions.png" style="width:50% border:5px royalblue">
 				<figcaption>The Artworks search page. Instructions for users are located in the search bar. The page takes advantage of minimalist aesthetics so as not to detract from the artworks.</figcaption>
 			</figure>
 			<br>
@@ -59,6 +59,8 @@
 				<figcaption>Subject facet options shown for a search of "Madonna and child." The facet filters suggested are responsive to the initial keyword search.</figcaption>
 			</figure>
 			<br>
+		</div>
+		<div id="pros-visuals2" class="column">
 			<figure>
 				<img src="Match_facet_search.png" alt="Match_facet_search.png" style="width:50%">
 				<figcaption>An advanced search for "Madonna and child" showing filters tab with a selected filter applied.</figcaption>
@@ -115,25 +117,26 @@
 
 		<div id="cons-visuals" class="column">
 			<figure>
-				<video width="1000" controls>
-					<source src="video_dropdown_issues.mp4" type="video/mp4">
-					<figcaption>The dropdown option selected does not appear because the title of the artwork is too close to a generic keyword.</figcaption>
+				<video width="50%" controls>
+					<source src="video_dropdown_issues.mp4" type="video/mp4">This media type is not supported.
 				</video>
+				<figcaption>The dropdown option selected does not appear because the title of the artwork is too close to a generic keyword.</figcaption>
 			</figure>
 			<figure>
 				<img src="Recognition_search.png" alt="WIP" style="max-width:50%">
-				<figcaption>WIP.</figcaption>
+				<figcaption>Results in the dropdown menu do not match the input in the search bar.</figcaption>
 			</figure>
 		</div>
 	</div>
 	
 	<h2 style="text-decoration-color:darkorange">Client Recommendations</h2>
-	<p>Insert here.
-	<p>The client is recommended to implement the following features to the Artworks search site:</p>
+	<p>We conclude that NGA's website is chic and visually classy, achieving the intended aesthetic for a national art museum. Overall the website's functionality is standard and easy to navigate, with some caveats. Searching is relatively easy to find and a variety of options are provided to users interested in browsing NGA's online catalog, be it a direct query search or a pearl-gathering method by perusing available selections ("Some of our favorites" or "You may be interested in"). Query searches using NGA's Advanced Artwork Search can be as vague or as specific as can be, though individuals may refine their searching through a variety of filters both before and during their search. NGA makes sure to provide users with a variety of tools to supplement their journey through its online collection.</p>
+	<p>However, while users are provided with tools to make searching for effective they are provided with few guardrails or signposts that help in crafting efficient search queries or correct mistakes or errors users commit. The real-time dropdown does not provide users with enough feedback to know their search will find what they are looking for, and search results do not always feature relevant results if the search term is vague or categorical. A lack of Boolean operator implementation means users must rely on filters to refine searches, which can confuse users when subject heirarchies sound very similar. If a search term is misspelled or otherwise misinputed, no direction is given to users indicating why their search failed. In a larger sense, the presence of a site-wide and artwork-specific search can cause users to mistake the two, and the inability to transfer searches between either can result in lost work and frustration. The same can be said for needing to use browser controls to navigate search results since no native "return to results" option exists. Finally, no FAQ for the artwork search exists so users must inherit the full cognitive load of diagnosing issues with searches.
+		
+	<p>With the above in mind, we recommend NGA implement the following features to the Artworks search site:</p>
 		<ol>
 			<li>Insert a “return to results” button so that users can return to their initial keyword and faceted results more securely.</li>
 			<li>Provide suggestions of search terms from the collection for entered keywords that are misspelled.</li>
-			<li>Include faceted filters on the initial search page before keyword terms are entered.</li>
 			<li>Have an advanced artwork search page where different subject-keyword combinations and Boolean operators can be used. Currently, OR and NOT are not recognized in the general search bar.</li>
 			<li>Provide a loading screen with a loader that has a corresponding time or percentage so users can know where they are in the loading process.</li>
 			<li>When a user is using the search bar, have a drop down with that fill in the rest of the search, like Google.</li>
